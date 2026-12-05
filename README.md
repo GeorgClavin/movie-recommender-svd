@@ -2,7 +2,7 @@
 
 ![Test error of every model we built](figures/hero.png)
 
-** I ended up finding that iterative SVD with k=5 performed the best of the 7 models with an RMSE of .9206, which was around 3.6% better than my User and Movie effects baseline of .9545. I also found out that SVD could identify patterns in movie preferences without knowing the actual genres of the movies. **
+**I ended up finding that iterative SVD with k=5 performed the best of the 7 models with an RMSE of .9206, which was around 3.6% better than my User and Movie effects baseline of .9545. I also found out that SVD could identify patterns in movie preferences without knowing the actual genres of the movies.**
 
 # The question
 
